@@ -1,0 +1,10 @@
+{
+  "id": "fail-unlinked-risk",
+  "expect": "fail",
+  "facts": {
+    "accountHost": "cameron.monday.com",
+    "allowedNumbers": [1],
+    "requiredHeadings": ["Plan health", "Risks", "Integration catalog", "Recent decisions"]
+  },
+  "markdown": "## Plan health\n- 1 item Done https://cameron.monday.com/boards/9001/pulses/101\n\n## Risks\n- SAP sandbox refresh delayed is linked to the plan https://cameron.monday.com/boards/9002/pulses/201\n\n## Integration catalog\n- Okta SSO is Done https://cameron.monday.com/boards/9003/pulses/301\n\n## Recent decisions\n- Tablet vendor locked https://cameron.monday.com/boards/9004/pulses/401\n"
+}

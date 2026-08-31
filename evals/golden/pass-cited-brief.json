@@ -1,0 +1,10 @@
+{
+  "id": "pass-cited-brief",
+  "expect": "pass",
+  "facts": {
+    "accountHost": "cameron.monday.com",
+    "allowedNumbers": [1, 2, 3, 4, 6],
+    "requiredHeadings": ["Plan health", "Risks", "Integration catalog", "Recent decisions"]
+  },
+  "markdown": "## Plan health\n- Histogram from the board: 4 Done, 3 Working on it, 1 Stuck, 4 Not started https://cameron.monday.com/boards/9001/pulses/101\n- SAP material master sync is Working on it https://cameron.monday.com/boards/9001/pulses/101\n- QC hold process in monday is Done https://cameron.monday.com/boards/9001/pulses/102\n\n## Risks\n- SAP sandbox refresh delayed is Stuck, High, linked to SAP sandbox access https://cameron.monday.com/boards/9002/pulses/201 https://cameron.monday.com/boards/9001/pulses/103\n- EDI partner not in UAT is Stuck, Medium, linked to receiving UAT https://cameron.monday.com/boards/9002/pulses/202 https://cameron.monday.com/boards/9001/pulses/104\n\n## Integration catalog\n- Okta SSO is Done https://cameron.monday.com/boards/9003/pulses/301\n- EDI inbound purchase orders is Stuck https://cameron.monday.com/boards/9003/pulses/302\n\n## Recent decisions\n- Tablet vendor locked after warehouse drop test https://cameron.monday.com/boards/9004/pulses/401\n- Salesforce CPQ is phase 2 after go-live https://cameron.monday.com/boards/9004/pulses/402\n"
+}

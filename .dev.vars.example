@@ -1,0 +1,6 @@
+# Demo token from cameron.monday.com only. Never monday.monday.com.
+# Keychain: monday-api-token-demo  (mcli-demo-setup-token)
+MONDAY_API_TOKEN=
+
+# OpenRouter key for x-ai/grok-4.6 (override model with OPENROUTER_MODEL in wrangler vars)
+OPENROUTER_API_KEY=

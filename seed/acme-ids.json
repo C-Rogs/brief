@@ -1,0 +1,23 @@
+{
+  "workspaceId": "7489837",
+  "workspaceName": "Acme Implement",
+  "accountSlug": "cameron",
+  "boards": {
+    "plan": {
+      "id": "5103213063",
+      "name": "Implementation Plan"
+    },
+    "risks": {
+      "id": "5103213064",
+      "name": "Risks"
+    },
+    "integrations": {
+      "id": "5103213065",
+      "name": "Integrations"
+    },
+    "decisions": {
+      "id": "5103213066",
+      "name": "Decisions"
+    }
+  }
+}

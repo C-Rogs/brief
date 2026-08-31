@@ -1,0 +1,10 @@
+{
+  "id": "fail-nps",
+  "expect": "fail",
+  "facts": {
+    "accountHost": "cameron.monday.com",
+    "allowedNumbers": [4, 72],
+    "requiredHeadings": ["Plan health", "Risks", "Integration catalog", "Recent decisions"]
+  },
+  "markdown": "## Plan health\n- 4 items Done https://cameron.monday.com/boards/9001/pulses/101\n- Customer NPS is 72 https://cameron.monday.com/boards/9001/pulses/101\n\n## Risks\n- Sandbox delay linked to plan https://cameron.monday.com/boards/9002/pulses/201 https://cameron.monday.com/boards/9001/pulses/103\n\n## Integration catalog\n- Okta SSO is Done https://cameron.monday.com/boards/9003/pulses/301\n\n## Recent decisions\n- Tablet vendor locked https://cameron.monday.com/boards/9004/pulses/401\n"
+}

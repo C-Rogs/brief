@@ -1,0 +1,5 @@
+{
+  "accountHost": "cameron.monday.com",
+  "allowedNumbers": [1, 2, 3, 4, 5, 6, 12],
+  "requiredHeadings": ["Plan health", "Risks", "Integration catalog", "Recent decisions"]
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "brief",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-08-31",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": true,
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "vars": {
+    "MONDAY_ACCOUNT_SLUG": "cameron",
+    "MONDAY_API_VERSION": "2026-01",
+    "OPENROUTER_MODEL": "x-ai/grok-4.6",
+    "WORKERS_AI_MODEL": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "AGENT_INSTANCE": "acme",
+    "BOARD_IDS": "5103213063,5103213064,5103213065,5103213066"
+  },
+  "ai": {
+    "binding": "AI"
+  },
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*", "/agents/*"]
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "BriefAgent",
+        "class_name": "BriefAgent"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["BriefAgent"]
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "brief-traces",
+      "database_id": "4fd9b244-b9e9-4c0d-af32-5e180d898d15",
+      "migrations_dir": "./migrations"
+    }
+  ]
+}
